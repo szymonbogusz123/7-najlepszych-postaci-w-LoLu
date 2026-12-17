@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="author" content="Szymon Bogusz">
+    <meta name="description" content="7 cudów Summoner's Rift">
+    <meta name="keywords" content="League of Legends, LoL, Gragas, Sylas, Vladimir, Teemo, Katarina, Twitch, Sion">
+    <title>Ankieta</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1 class="logo">7 najlepszych postaci <span>w LoLu</span></h1>
+    </header>
+    <nav>
+        <input type="checkbox" id="przelacznik">
+        <label for="przelacznik" class="szerokosc">&#9776; Menu</label>
+        <ul>
+            <li><a href="index.html">Strona główna</a></li>
+            <li><a href="postacie.html">Postacie</a></li>
+            <li><a href="ankieta.html" class="aktywny">Ankieta</a></li>
+            <li><a href="multimedia.html">Multimedia</a></li>
+        </ul>
+    </nav>
+    <main>
+        <section>
+            <h2>Ankieta</h2>
+            <form action="dziekuje.html" method="get">
+                <fieldset>
+                    <legend>O Tobie</legend>
+                    <label for="nick">Twój nick:</label>
+                    <input type="text" id="nick" name="nick" required>
+                    <label for="wiek">Wiek:</label>
+                    <input type="number" id="wiek" name="wiek" min="1" max="99">
+                </fieldset>
+                <fieldset>
+                    <legend>Jak często grasz?</legend>
+                    <label><input type="radio" name="czas" value="codziennie"> codziennie</label>
+                    <label><input type="radio" name="czas" value="tydzien"> kilka razy w tygodniu</label>
+                    <label><input type="radio" name="czas" value="rzadko"> rzadko</label>
+                </fieldset>
+                <fieldset>
+                    <legend>Twoje ulubione linie</legend>
+                    <label><input type="checkbox" name="linia" value="gora"> góra</label>
+                    <label><input type="checkbox" name="linia" value="dzungla"> dżungla</label>
+                    <label><input type="checkbox" name="linia" value="srodek"> środek</label>
+                    <label><input type="checkbox" name="linia" value="dol"> dół</label>
+                    <label><input type="checkbox" name="linia" value="wsparcie"> wsparcie</label>
+                </fieldset>
+                <fieldset>
+                    <legend>Twój faworyt</legend>
+                    <label for="postac">Wybierz postać:</label>
+                    <select id="postac" name="postac">
+                        <option value="gragas">Gragas</option>
+                        <option value="sylas">Sylas</option>
+                        <option value="vladimir">Vladimir</option>
+                        <option value="teemo">Teemo</option>
+                        <option value="katarina">Katarina</option>
+                        <option value="twitch">Twitch</option>
+                        <option value="sion">Sion</option>
+                    </select>
+                </fieldset>
+                <input type="submit" value="Wyślij">
+                <input type="reset" value="Wyczyść">
+            </form>
+        </section>
+    </main>
+    <footer>
+        <p>
+            Autor: Szymon Bogusz <br>
+            klasa 2ta
+        </p>
+    </footer>
+</body>
+</html>
